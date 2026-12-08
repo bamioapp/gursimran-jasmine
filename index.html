@@ -259,8 +259,8 @@ a{color:#f5dca6}a:hover{color:#fff3d6}
 @keyframes kbIn{0%{opacity:0;transform:scale(1.02)}3.3%{opacity:1}16.7%{opacity:1}20%{opacity:0;transform:scale(1.2)}100%{opacity:0;transform:scale(1.2)}}
 @keyframes kbOut{0%{opacity:0;transform:scale(1.22)}3.3%{opacity:1}16.7%{opacity:1}20%{opacity:0;transform:scale(1.03)}100%{opacity:0;transform:scale(1.03)}}
 @keyframes kbUp{0%{opacity:0;transform:scale(1.16) translateY(4%)}3.3%{opacity:1}16.7%{opacity:1}20%{opacity:0;transform:scale(1.16) translateY(-4%)}100%{opacity:0;transform:scale(1.16) translateY(-4%)}}
-.slides img:nth-child(1){object-position:50% 50%}.slides img:nth-child(2){object-position:50% 100%}.slides img:nth-child(3){object-position:50% 50%}.slides img:nth-child(4){object-position:50% 14%}.slides img:nth-child(5){object-position:50% 38%}.slides img:nth-child(6){object-position:50% 50%}
-.jw:nth-child(1) .win img{object-position:28% 50%}.jw:nth-child(2) .win img{object-position:50% 50%}.jw:nth-child(3) .win img{object-position:50% 50%}.jw:nth-child(4) .win img{object-position:50% 19%}.jw:nth-child(5) .win img{object-position:50% 30%}.jw:nth-child(6) .win img{object-position:50% 50%}
+.slides img:nth-child(1){object-position:50% 50%}.slides img:nth-child(2){object-position:50% 100%}.slides img:nth-child(3){object-position:50% 14%}.slides img:nth-child(4){object-position:50% 50%}.slides img:nth-child(5){object-position:50% 38%}.slides img:nth-child(6){object-position:50% 50%}
+.jw:nth-child(1) .win img{object-position:28% 50%}.jw:nth-child(2) .win img{object-position:50% 50%}.jw:nth-child(3) .win img{object-position:50% 19%}.jw:nth-child(4) .win img{object-position:50% 50%}.jw:nth-child(5) .win img{object-position:50% 30%}.jw:nth-child(6) .win img{object-position:50% 50%}
 .dots{position:absolute;left:0;right:0;top:16px;display:flex;justify-content:center;gap:6px;pointer-events:none}
 .dots i{width:22px;height:3px;border-radius:3px;background:rgba(255,240,205,.3);overflow:hidden;position:relative}
 .dots i::after{content:'';position:absolute;inset:0;background:#fff0c8;transform:scaleX(0);transform-origin:left;animation:dot 30s linear infinite}
@@ -456,8 +456,8 @@ a{color:#f5dca6}a:hover{color:#fff3d6}
 <div class="slides">
 <img src="assets/j1.webp" alt="Jasmine laughing as she looks up at Gursimran in sunglasses, in front of red and white roses">
 <img src="assets/j6.webp" alt="Jasmine and Gursimran sharing a smile at a celebration beneath crystal chandeliers">
-<img src="assets/j4.webp" alt="Gursimran pointing into the distance with Jasmine on a lakeside pier">
 <img src="assets/j2.webp" alt="Jasmine in a black dress looking up at Gursimran in a brown jacket">
+<img src="assets/j4.webp" alt="Gursimran pointing into the distance with Jasmine on a lakeside pier">
 <img src="assets/j5.webp" alt="A selfie of Jasmine with Gursimran resting his head beside her">
 <img src="assets/j3.webp" alt="A playful selfie of Gursimran and Jasmine">
 </div>
@@ -552,8 +552,8 @@ a{color:#f5dca6}a:hover{color:#fff3d6}
 <div id="jgrid" class="jgrid">
 <button class="jw" data-act="open" data-i="0" aria-label="Open photo 1 of 6"><span class="win"><img src="assets/j1.webp" alt="Jasmine laughing as she looks up at Gursimran in sunglasses, in front of red and white roses" loading="lazy"></span></button>
 <button class="jw" data-act="open" data-i="1" aria-label="Open photo 2 of 6"><span class="win"><img src="assets/j6.webp" alt="Jasmine and Gursimran sharing a smile at a celebration beneath crystal chandeliers" loading="lazy"></span></button>
-<button class="jw" data-act="open" data-i="2" aria-label="Open photo 3 of 6"><span class="win"><img src="assets/j4.webp" alt="Gursimran pointing into the distance with Jasmine on a lakeside pier" loading="lazy"></span></button>
-<button class="jw" data-act="open" data-i="3" aria-label="Open photo 4 of 6"><span class="win"><img src="assets/j2.webp" alt="Jasmine in a black dress looking up at Gursimran in a brown jacket" loading="lazy"></span></button>
+<button class="jw" data-act="open" data-i="2" aria-label="Open photo 3 of 6"><span class="win"><img src="assets/j2.webp" alt="Jasmine in a black dress looking up at Gursimran in a brown jacket" loading="lazy"></span></button>
+<button class="jw" data-act="open" data-i="3" aria-label="Open photo 4 of 6"><span class="win"><img src="assets/j4.webp" alt="Gursimran pointing into the distance with Jasmine on a lakeside pier" loading="lazy"></span></button>
 <button class="jw" data-act="open" data-i="4" aria-label="Open photo 5 of 6"><span class="win"><img src="assets/j5.webp" alt="A selfie of Jasmine with Gursimran resting his head beside her" loading="lazy"></span></button>
 <button class="jw" data-act="open" data-i="5" aria-label="Open photo 6 of 6"><span class="win"><img src="assets/j3.webp" alt="A playful selfie of Gursimran and Jasmine" loading="lazy"></span></button>
 </div>
@@ -650,7 +650,7 @@ a{color:#f5dca6}a:hover{color:#fff3d6}
   var $ = function (s) { return document.querySelector(s); };
   var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
   var inv = $('#inv'), gateEl = $('#gatescreen'), music = $('#music'), shabad = $('#shabad');
-  var PICS = ['assets/j1.webp', 'assets/j6.webp', 'assets/j4.webp', 'assets/j2.webp', 'assets/j5.webp', 'assets/j3.webp'], ALTS = ['Jasmine laughing as she looks up at Gursimran in sunglasses, in front of red and white roses', 'Jasmine and Gursimran sharing a smile at a celebration beneath crystal chandeliers', 'Gursimran pointing into the distance with Jasmine on a lakeside pier', 'Jasmine in a black dress looking up at Gursimran in a brown jacket', 'A selfie of Jasmine with Gursimran resting his head beside her', 'A playful selfie of Gursimran and Jasmine'];
+  var PICS = ['assets/j1.webp', 'assets/j6.webp', 'assets/j2.webp', 'assets/j4.webp', 'assets/j5.webp', 'assets/j3.webp'], ALTS = ['Jasmine laughing as she looks up at Gursimran in sunglasses, in front of red and white roses', 'Jasmine and Gursimran sharing a smile at a celebration beneath crystal chandeliers', 'Jasmine in a black dress looking up at Gursimran in a brown jacket', 'Gursimran pointing into the distance with Jasmine on a lakeside pier', 'A selfie of Jasmine with Gursimran resting his head beside her', 'A playful selfie of Gursimran and Jasmine'];
   var scene = null, soundOn = true, started = false, track = null, playing = false;
   var openTimer, autoTimer, scrollTimer, fadeIv, ac = null, lbIndex = null, tx = null;
 
